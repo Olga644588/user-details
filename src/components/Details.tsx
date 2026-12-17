@@ -72,9 +72,9 @@ export default function Details({ info }: DetailsProps) {
             loading="lazy"
           />
           <h2>{data.name}</h2>
-          <p>Город: {data.details.city}</p>
-          <p>Компания: {data.details.company}</p>
-          <p>Должность: {data.details.position}</p>
+          <p>City: {data.details.city}</p>
+          <p>Company: {data.details.company}</p>
+          <p>Position: {data.details.position}</p>
         </div>
       )}
     </div>
