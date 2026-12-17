@@ -1,0 +1,86 @@
+.app {
+  display: flex;
+  gap: 20px;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.list {
+  width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list li {
+  padding: 10px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.list li:hover {
+  background: #f0f0f0;
+}
+
+.list li.active {
+  background: #4a90d9;
+  color: #fff;
+}
+
+.details {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  min-height: 200px;
+}
+
+.details.empty {
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader {
+  font-size: 18px;
+  color: #4a90d9;
+  font-weight: bold;
+}
+
+.error {
+  color: #d93025;
+  font-weight: bold;
+}
+
+.card {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card .avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  float: right;
+  margin-left: 16px;
+}
+
+.card h2,
+.card p {
+  overflow: hidden;
+  display: block;
+}
